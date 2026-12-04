@@ -71,7 +71,7 @@
       "xunlong_orangepi-r1-plus",
       "xunlong_orangepi-r1-plus-lts"
     ],
-    "last_updated": "2026-12-02T23:44:56.388926Z"
+    "last_updated": "2026-12-04T02:47:30.765977Z"
   },
   "stable_25_12_2": {
     "version_name": "25.12.2",
@@ -142,7 +142,7 @@
       "xunlong_orangepi-r1-plus",
       "xunlong_orangepi-r1-plus-lts"
     ],
-    "last_updated": "2026-12-02T23:44:56.797127Z"
+    "last_updated": "2026-12-04T02:47:31.180019Z"
   },
   "latest_stable": {
     "version_name": "25.12.2",
@@ -213,6 +213,6 @@
       "xunlong_orangepi-r1-plus",
       "xunlong_orangepi-r1-plus-lts"
     ],
-    "last_updated": "2026-12-02T23:44:56.797127Z"
+    "last_updated": "2026-12-04T02:47:31.180019Z"
   }
 }
